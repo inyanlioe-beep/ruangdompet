@@ -1,0 +1,12 @@
+{
+  "name": "ruangdompet",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Pencatat cashflow offline (vanilla JS, zero dependency)",
+  "scripts": {
+    "test": "node --test --test-reporter=spec \"tests/**/*.test.mjs\"",
+    "serve": "node tools/serve.js",
+    "lint": "node tools/check.js"
+  },
+  "devDependencies": {}
+}

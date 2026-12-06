@@ -1,0 +1,23 @@
+{
+  "name": "RuangDompet — Pencatat Cashflow",
+  "short_name": "RuangDompet",
+  "description": "Catat pemasukan, pengeluaran, dompet, budget, dan laporan keuangan pribadi secara offline.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f6f8",
+  "theme_color": "#147d70",
+  "categories": ["finance", "productivity", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Tambah transaksi", "short_name": "Tambah", "url": "./index.html?action=add" },
+    { "name": "Laporan", "short_name": "Laporan", "url": "./index.html?view=laporan" }
+  ]
+}
