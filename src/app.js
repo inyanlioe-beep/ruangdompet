@@ -774,7 +774,7 @@
     showModal('txModal');
   }
 
-  async   async function saveTransaction(event) {
+  async function saveTransaction(event) {
     if (event) event.preventDefault();
     const id = $('txId').value;
     const title = $('txTitle').value.trim();
